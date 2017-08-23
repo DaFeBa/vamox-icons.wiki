@@ -1,4 +1,4 @@
-# Welcome to the vamox-icons wiki!#
+# **Welcome to the vamox-icons wiki!** #
 # Bienvenido a la wiki de vamox-icons #
 
 ***
