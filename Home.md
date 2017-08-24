@@ -1,5 +1,5 @@
 # **Welcome to the vamox-icons wiki!** #
-# Bienvenido a la wiki de vamox-icons #
+## Bienvenido a la wiki de vamox-icons ##
 
 ***
 ## What is vamox? ##
