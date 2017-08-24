@@ -34,7 +34,7 @@ The icon theme for Vamox is a completely original design: one perspective for ev
 
 Vamox-icons are made with an original perspective, done after several months of testing.
 
-[[ Read more... ]](https://github.com/DaFeBa/vamox-icons/wiki/Howto-make-icons)
+[ Read more... ](https://github.com/DaFeBa/vamox-icons/wiki/Howto-make-icons)
 
 ***
 ### Inspirations for vamox ###
