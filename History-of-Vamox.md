@@ -15,23 +15,25 @@
 * making all the work for the university using FLOSS
 * "Vamox" name started as a joke, but eventually was the name of our blog.
 
-2088
+2008
 
 * Keep using FLOSS in almost everything (University and outside jobs)
 * March: Graduation Thesis started
 * Dic 18: Thesis completed.
 * Dic 19: theme in gnome-look. Hosting in Google site reach limit bandwidth.
 
-2009 to 2016
-(needs completing)
+2009 
+* Vamox.CD packaging published
 
+2013
 * Vamox 1.5
-* Weather icons
-* Moon Cycle icons
-* Vamox 2.x
-* mate and Ceibo added
+
+2014
+* From versions 1.6 to 2.0
+* Nov 2.0.1
 
 2017
 
 * Github started
 * Jacarandá Theme
+* v 2.0.2 & 2.0.3
