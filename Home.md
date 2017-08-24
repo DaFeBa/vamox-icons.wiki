@@ -32,8 +32,9 @@ The icon theme for Vamox is a completely original design: one perspective for ev
 
 ![Vamox perspective](http://1.bp.blogspot.com/_8whA9bhJack/Sav5Ag8hxwI/AAAAAAAAACI/kZ542cupSXk/s320/08-09-10-scanperspec.jpg)
 
-(translation needed)
-Perspectiva a dos puntos de fuga, con triangulo de Tartaglia para evitar la distorsión de otros iconos similares. Read more... 
+Vamox-icons are made with an original perspective, done after several months of testing.
+
+[[ Read more... ]](https://github.com/DaFeBa/vamox-icons/wiki/Howto-make-icons)
 
 ***
 ### Inspirations for vamox ###
