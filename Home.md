@@ -1,6 +1,8 @@
 # **Welcome to the vamox-icons wiki!** #
 ## Bienvenido a la wiki de vamox-icons ##
 
+![vamox icons 4 colours](http://images.imagebam.com/c7/ef/8e/daa315587473863.png)
+
 ***
 ## What is vamox? ##
 
