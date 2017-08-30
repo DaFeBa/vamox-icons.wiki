@@ -1,11 +1,11 @@
 # The design in Vamox-icons #
-Thinking how to make icons that were different to the "hyper-realism" or superflat trends, we wanted something easy to understand specially for people migrating from non GNU/Linux systems. 
+Thinking how to make icons that were different to the "hyper-realism" or superflat trends, we wanted something easy to understand specially for people migrating from non GNU/Linux systems.
 
 ***
 
 ## Perspective ##
 
-It tooks months to define a good system, a perspective for every icon, small or large.
+It tooks months to define a good system, a perspective for every icon, small or large. Vamox uses a two-point perspective.
 
 ![Vamox Perspective](http://1.bp.blogspot.com/_8whA9bhJack/Sav5Ag8hxwI/AAAAAAAAACI/kZ542cupSXk/s320/08-09-10-scanperspec.jpg)
 
